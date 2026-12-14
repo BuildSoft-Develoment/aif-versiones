@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "paquete": "aif",
+  "version": "0.1.0",
+  "buildId": "0.1.0+06a3357a628c",
+  "commit": "06a3357a628c65c8acc8e177e1f4a168d75271ae",
+  "firma": {
+    "algoritmo": "ed25519",
+    "clave": "aif-2026",
+    "fichero": "version-0.1.0/bundle.json.sig"
+  },
+  "esquema": {
+    "cambia": true,
+    "hasta": 158
+  },
+  "novedades": [
+    "El asistente sabe dónde está cada página, también las que se abren desde otra, y cómo se llega a ella",
+    "Dos pruebas que caían con el equipo cargado, arregladas en las pruebas",
+    "Una fase con OpenCode ya no falla si OpenCode tarda en arrancar: AIF reintenta abrir su sesión, y lo dice",
+    "Los avisos de la consola ya no tapan «Avanzar» ni nada de arriba",
+    "Un harness que se calla dice cómo acabó, y dos Escape seguidos dejan la pantalla completa del editor",
+    "Lo que el asistente pinta de un acto o de una lectura habla con las palabras de la consola",
+    "Al cerrar un run, AIF borra la copia que el CLI de Claude guardó de sus conversaciones",
+    "La guía del asistente habla para personas: para qué sirve cada pantalla, qué quiere decir cada estado y cada acto por lo que hace",
+    "El asistente dice cada negativa con su código, y lo que da al panel va en palabras de persona",
+    "El asistente arranca sin los plugins que trae el propio CLI de Claude",
+    "El asistente de la consola, su panel",
+    "Una respuesta del agente que ya llegó no pierde contra el plazo",
+    "El asistente no deja nada fuera de AIF, y su filtro no tapa lo que no es secreto",
+    "El asistente de la consola, por dentro",
+    "AIF publica sus versiones firmadas, y el binario oficial trae la clave",
+    "La credencial de una forja no sale de su origen cuando git sigue una redirección",
+    "La e2e de registrar lo que tiene la rama ya no depende de la prisa",
+    "La batería de Go reparte por tiempos, y cómo se refrescan",
+    "Lo que se ofrece a una ejecución según cómo terminó, y sus fases por su nombre",
+    "GitLab, el segundo proveedor de repositorio",
+    "Y 280 novedades más: están en las notas de actualización de AIF."
+  ],
+  "binarios": [
+    {
+      "plataforma": "linux/amd64",
+      "ruta": "version-0.1.0/aif-linux-amd64"
+    },
+    {
+      "plataforma": "windows/amd64",
+      "ruta": "version-0.1.0/aif-windows-amd64.exe"
+    }
+  ],
+  "ficheros": [
+    {
+      "ruta": "version-0.1.0/aif-linux-amd64",
+      "sha256": "5664df7394197a639b0c751e193d47008a65f3d5264fdbf8fb7dff4a0af3f619",
+      "bytes": 72349518
+    },
+    {
+      "ruta": "version-0.1.0/aif-windows-amd64.exe",
+      "sha256": "f63f30ec2dd87300a3ea7d30d2351cf9149b71f93cd636b8c3a54c705df83b76",
+      "bytes": 73323520
+    }
+  ]
+}
