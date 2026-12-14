@@ -8,10 +8,10 @@ Aquí se publican las versiones firmadas de **AIF local**, para quien quiera des
 
 | Sistema | Descarga | SHA-256 |
 |---|---|---|
-| Windows (x64) | [aif-windows-amd64.exe](https://raw.githubusercontent.com/BuildSoft-Develoment/aif-versiones/main/version-0.1.0/aif-windows-amd64.exe) | `f63f30ec2dd87300a3ea7d30d2351cf9149b71f93cd636b8c3a54c705df83b76` |
-| Linux (x64) | [aif-linux-amd64](https://raw.githubusercontent.com/BuildSoft-Develoment/aif-versiones/main/version-0.1.0/aif-linux-amd64) | `5664df7394197a639b0c751e193d47008a65f3d5264fdbf8fb7dff4a0af3f619` |
+| Windows (x64) | [aif-windows-amd64.exe](https://github.com/BuildSoft-Develoment/aif-versiones/releases/download/v0.1.0/aif-windows-amd64.exe) | `f63f30ec2dd87300a3ea7d30d2351cf9149b71f93cd636b8c3a54c705df83b76` |
+| Linux (x64) | [aif-linux-amd64](https://github.com/BuildSoft-Develoment/aif-versiones/releases/download/v0.1.0/aif-linux-amd64) | `5664df7394197a639b0c751e193d47008a65f3d5264fdbf8fb7dff4a0af3f619` |
 
-Las novedades de cada versión van en su manifiesto, [`version-0.1.0/bundle.json`](version-0.1.0/bundle.json).
+Todas las versiones, con sus ficheros, están en la [página de versiones](https://github.com/BuildSoft-Develoment/aif-versiones/releases). Las novedades de cada una van en su manifiesto, [`version-0.1.0/bundle.json`](version-0.1.0/bundle.json).
 
 ### Primera vez
 
